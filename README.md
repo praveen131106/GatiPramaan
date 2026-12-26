@@ -2,23 +2,24 @@
 
 **The speed sign that proves whether it works.** (gati = speed, pramaan = proof)
 
-Road Safety Hackathon 2027 · Theme 1: Safer Speeds on Rural Roads and Highways
-Protects: people walking, crossing and riding two-wheelers where highways pass through villages.
+Road Safety Hackathon 2027 · Team GatiPramaan, RGUKT Andhra Pradesh
+[Live demo](https://praveen131106.github.io/GatiPramaan/web/) · [Demo video](https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_demo_video.mp4) · [Pitch deck](https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_pitch_deck.pdf)
 
-## Problem
+## 1. Theme and problem
+
+**Theme 1: Safer Speeds on Rural Roads and Highways.** It protects people walking, crossing and riding two-wheelers where highways pass through villages.
 
 Highway traffic carries highway speed into villages. Authorities install radar speed signs, but a sign only shows a driver's speed. It does not show whether drivers slowed down where people cross. A sign that does nothing can stay for years, while the village still needs a raised crossing.
 
-## Solution
+## 2. Solution overview
 
-1. A **sign unit** at the village entry measures speed and shows it to speeding drivers.
-2. Its display goes ON and OFF in random half-hour turns. The timetable is fixed by a published seed before the trial.
-3. A **witness unit** about 150 m further on, inside the village, measures speed again. It has no display.
-4. After 7 or 14 days the software compares ON with OFF and gives one verdict: **KEEP**, **UPGRADE** to physical calming, or **KEEP MEASURING**.
+**What it does:** a radar speed sign that tests itself and gives the engineer one verdict: **KEEP** the sign, **UPGRADE** to physical calming, or **KEEP MEASURING**.
+
+**Who uses it:** road engineers in the PWD, NHAI and district road safety committees. A junior engineer or local college team can run it with one visit a week.
 
 No cameras, number plates or fines.
 
-## Status: what is real today
+### What is real today
 
 | Item | Status |
 |---|---|
@@ -30,7 +31,26 @@ No cameras, number plates or fines.
 | Sign and witness hardware | **Planned** |
 | Trial with real drivers | **Planned** |
 
-## Set up and run
+## 3. How it works
+
+1. A **sign unit** at the village entry measures speed and shows it to speeding drivers.
+2. Its display goes ON and OFF in random half-hour turns. The timetable is fixed by a published seed before the trial.
+3. A **witness unit** about 150 m further on, inside the village, measures speed again. It has no display.
+4. After 7 or 14 days the software compares ON with OFF and gives the verdict.
+
+```mermaid
+flowchart LR
+  V[Vehicle] --> G[Sign unit<br/>radar + ESP32 + display]
+  G --> W[Witness unit, 150 m on<br/>radar + ESP32]
+  S[Published ON/OFF timetable] --> G
+  W --> A[Compare OFF with ON]
+  S --> A
+  A --> D[KEEP / UPGRADE / KEEP MEASURING]
+```
+
+Design details: `docs/PROJECT_ARCHITECTURE.md`. Circuit connections: `hardware/BILL_OF_MATERIALS.md`.
+
+## 4. Setup and run
 
 You need Python 3.10 or newer. Node.js and g++ are optional: two tests skip without them.
 
@@ -52,7 +72,20 @@ python -m gatipramaan analyse sample_data/SIMULATED_witness_works.csv --seed 202
 
 **Measure real speeds with a phone:** see `docs/IMPLEMENTATION_GUIDE.md`, step 3.
 
-## Results (simulation, not field data)
+**Build the hardware:** follow `docs/IMPLEMENTATION_GUIDE.md`, steps 4 to 6.
+
+## 5. Data and components
+
+All traffic in `sample_data/` is synthetic and labelled SIMULATED. Assumptions are in `gatipramaan/sim.py`. Parts and estimated costs are in `hardware/BILL_OF_MATERIALS.md`: about ₹6,000 for the bench prototype and ₹30,200 for a field set.
+
+| Main component | Quantity |
+|---|---:|
+| HLK-LD2451 24 GHz vehicle radar | 2 |
+| ESP32 DevKit | 2 |
+| DS3231 clock module | 2 |
+| LED display | 1 |
+
+## 6. Results
 
 1,000 simulated 14-day trials per row, 1,500 vehicles a day.
 
@@ -74,9 +107,18 @@ For the same useless sign, a before-and-after comparison wrongly reported succes
 
 Full numbers: `results/validation.json`.
 
-## Data and components
+## 7. Demo and pitch links
 
-All traffic in `sample_data/` is synthetic and labelled SIMULATED. Assumptions are in `gatipramaan/sim.py`. Parts and estimated costs are in `hardware/BILL_OF_MATERIALS.md`: about ₹6,000 for the bench prototype and ₹30,200 for a field set.
+- **Demo video (1 min 57 s):** https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_demo_video.mp4
+- **Pitch deck:** https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_pitch_deck.pdf
+- **Live demo (simulated traffic):** https://praveen131106.github.io/GatiPramaan/web/
+
+## 8. Team
+
+| Name | Responsible for |
+|---|---|
+| Praveen Kumar Nayak (lead) | Firmware, radar reader and tracker, hardware design |
+| ArunKumar Perisetti | Analysis, testing, demo and pitch |
 
 ## Folder guide
 
@@ -90,19 +132,6 @@ All traffic in `sample_data/` is synthetic and labelled SIMULATED. Assumptions a
 | `hardware/` | Parts, wiring, costs |
 | `docs/` | Problem, proposal, architecture, technical notes, build guide |
 | `submission/` | Idea document, pitch deck, demo video |
-
-## Demo and deck
-
-- Live demo (simulated traffic): https://praveen131106.github.io/GatiPramaan/web/
-- Demo video: `submission/GatiPramaan_demo_video.mp4` (1 min 57 s)
-- Pitch deck: `submission/GatiPramaan_pitch_deck.pptx`
-
-## Team GatiPramaan
-
-| Name | Role |
-|---|---|
-| Praveen Kumar Nayak | Team lead, firmware, radar and hardware |
-| ArunKumar Perisetti | Analysis, testing, demo and pitch |
 
 ## Credits
 
