@@ -3,7 +3,7 @@
 **The speed sign that proves whether it works.** (gati = speed, pramaan = proof)
 
 Road Safety Hackathon 2027 · Team GatiPramaan, RGUKT Andhra Pradesh
-[Live demo](https://praveen131106.github.io/GatiPramaan/web/) · [Demo video](https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_demo_video.mp4) · [Pitch deck](https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_pitch_deck.pdf)
+[Live demo](https://praveen131106.github.io/GatiPramaan/web/) · [Demo video](https://praveen131106.github.io/GatiPramaan/submission/GatiPramaan_demo_video.mp4) · [Pitch deck](https://praveen131106.github.io/GatiPramaan/submission/GatiPramaan_pitch_deck.pdf)
 
 ## 1. Theme and problem
 
@@ -109,8 +109,8 @@ Full numbers: `results/validation.json`.
 
 ## 7. Demo and pitch links
 
-- **Demo video (1 min 57 s):** https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_demo_video.mp4
-- **Pitch deck:** https://github.com/praveen131106/GatiPramaan/blob/main/submission/GatiPramaan_pitch_deck.pdf
+- **Demo video (1 min 57 s):** https://praveen131106.github.io/GatiPramaan/submission/GatiPramaan_demo_video.mp4
+- **Pitch deck:** https://praveen131106.github.io/GatiPramaan/submission/GatiPramaan_pitch_deck.pdf
 - **Live demo (simulated traffic):** https://praveen131106.github.io/GatiPramaan/web/
 
 ## 8. Team
