@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GatiPramaan live demo</title>
+<meta name="claude:search" content="Interactive demo of a radar speed sign that tests whether it works. A road scene shows vehicles passing a sign and a second sensor inside a village, all on simulated traffic. A chart builds evidence over 14 days and gives a verdict: keep, upgrade or keep measuring. Dark road-sign look. Also a road safety simulator.">
+<style>
+:root{--bg:#10151b;--panel:#1a222b;--ink:#eef2f5;--mute:#a3b0bb;--amber:#ffb524;--green:#46c98b;--red:#ff7361;--line:#33404c}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 Inter,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 24px}
+h1{font-size:22px;font-weight:800}h1 span{color:var(--amber)}
+.badge{font-size:13px;font-weight:700;color:#10151b;background:var(--amber);border-radius:4px;padding:3px 8px}
+.ctl{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+button,label.file{font-family:inherit;font-size:14px;font-weight:600;line-height:1;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,label.file:focus-within{outline:3px solid var(--amber);outline-offset:2px}
+label.file input{position:absolute;opacity:0;width:1px}
+#road{display:block;width:100%;height:300px}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px;padding:14px 24px 16px}
+section{background:var(--panel);border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;min-width:0}
+h2{font-size:15px;font-weight:700}
+#chart{flex:1;width:100%;min-height:170px}
+#verdict{font-size:34px;font-weight:800;line-height:1.1;margin:4px 0}
+#why{color:var(--mute);font-size:15px;min-height:42px}
+dl{display:grid;grid-template-columns:1fr auto;gap:3px 12px;margin-top:auto;font-size:15px;font-variant-numeric:tabular-nums}
+dt{color:var(--mute)}dd{font-weight:700;text-align:right}
+#cap{display:none}
+body.film{width:1280px;height:720px;min-height:0;overflow:hidden;position:relative}
+body.film .ctl{display:none}body.film #road{height:276px}body.film main{flex:none;height:300px;padding:10px 24px;align-items:stretch}body.film section{min-height:0;overflow:hidden}body.film #chart{flex:none;height:228px;min-height:0}
+body.film #cap{display:flex;align-items:center;position:absolute;left:0;right:0;bottom:0;height:92px;background:#000;padding:0 40px;font-size:27px;font-weight:600;line-height:1.25}
+#over{display:none;position:absolute;left:24px;right:24px;top:52px;bottom:100px;background:var(--panel);border-radius:10px;z-index:2;padding:24px 32px}
+#over pre{font:19px/1.5 "DejaVu Sans Mono",Consolas,monospace;white-space:pre-wrap;color:#d8e2ea}
+.bar{display:grid;grid-template-columns:430px 1fr;gap:20px;align-items:center;margin:26px 0;font-size:22px}
+.bar i{display:block;height:46px;border-radius:0 6px 6px 0;min-width:4px}.bar div{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:800}
+#over h3{font-size:28px;margin-bottom:12px}#over p{font-size:20px;color:var(--mute)}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.ctl{margin-left:0}#road{height:230px}}
+</style></head><body>
+<header><h1>Gati<span>Pramaan</span></h1><span class="badge" id="badge">SIMULATED TRAFFIC</span>
+<div class="ctl"><button id="b1" aria-pressed="true">Sign that works</button><button id="b0" aria-pressed="false">Sign drivers ignore</button>
+<button id="pause">Pause</button><label class="file">Open a witness log (CSV)<input type="file" id="csv" accept=".csv"></label></div></header>
+<canvas id="road" role="img" aria-label="Road entering a village with a speed sign at the entry and a second sensor inside the village"></canvas>
+<main><section><h2 id="ct">Speed reduction inside the village, as evidence builds up</h2><canvas id="chart" role="img" aria-label="Estimated speed reduction with its uncertainty band, by day"></canvas></section>
+<section><h2 id="day">Day 0 of 14</h2><div id="verdict">KEEP MEASURING</div><p id="why"></p>
+<dl><dt>Vehicles measured</dt><dd id="n">0</dd><dt>ON/OFF pairs compared</dt><dd id="p">0</dd><dt>Speed reduction</dt><dd id="r">–</dd><dt>Modelled fall in deaths*</dt><dd id="f">–</dd></dl>
+<p style="font-size:12.5px;color:var(--mute);margin-top:6px">*Published speed model applied to this stretch. Not a measured result.</p></section></main>
+<div id="over"></div><div id="cap"></div>
+<script src="core.js"></script><script src="app.js"></script></body></html>

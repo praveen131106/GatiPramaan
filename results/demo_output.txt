@@ -1,0 +1,17 @@
+
+=== SIMULATED village: Sign that works (true effect 4 km/h, hidden from the analysis) ===
+Vehicles logged           : 20045
+ON/OFF block pairs used   : 285
+Mean speed reduction      : 4.4 km/h (97.5% interval 3.9 to 4.9)
+85th percentile reduction : 4.5 km/h
+Fewer drivers over limit  : 13.4 percentage points
+VERDICT                   : KEEP
+Modelled fall in deaths   : about 30% (27-33%) on the measured stretch, if sustained [MODEL]
+
+=== SIMULATED village: Sign drivers ignore (true effect 0 km/h, hidden from the analysis) ===
+Vehicles logged           : 19859
+ON/OFF block pairs used   : 280
+Mean speed reduction      : 0.1 km/h (97.5% interval -0.4 to 0.5)
+85th percentile reduction : 0.2 km/h
+Fewer drivers over limit  : -0.3 percentage points
+VERDICT                   : UPGRADE

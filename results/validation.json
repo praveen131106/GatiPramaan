@@ -1,0 +1,218 @@
+{
+ "note": "Synthetic traffic. Assumptions are in gatipramaan/sim.py.",
+ "effects": [
+  {
+   "settings": {
+    "effect": 0
+   },
+   "trials": 1000,
+   "keep": 0.0,
+   "upgrade": 1.0,
+   "undecided": 0.0,
+   "mean_estimate": -0.02013184455279931,
+   "interval_contains_truth": 0.976,
+   "wrongly_claims_any_effect": 0.009,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 1
+   },
+   "trials": 1000,
+   "keep": 0.001,
+   "upgrade": 0.994,
+   "undecided": 0.005,
+   "mean_estimate": 0.9482472889619218,
+   "interval_contains_truth": 0.977,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 2
+   },
+   "trials": 1000,
+   "keep": 0.592,
+   "upgrade": 0.033,
+   "undecided": 0.375,
+   "mean_estimate": 2.0350075390373807,
+   "interval_contains_truth": 0.957,
+   "wrongly_claims_any_effect": null,
+   "median_days": 14.0
+  },
+  {
+   "settings": {
+    "effect": 3
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 2.9798327071868127,
+   "interval_contains_truth": 0.976,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 4
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 3.979811073993612,
+   "interval_contains_truth": 0.976,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 6
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 5.979722707963948,
+   "interval_contains_truth": 0.976,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  }
+ ],
+ "before_after_false_success": {
+  "per_vehicle_test": 0.406,
+  "daily_mean_test": 0.126
+ },
+ "low_volume": [
+  {
+   "settings": {
+    "effect": 4.0,
+    "veh_day": 100
+   },
+   "trials": 1000,
+   "keep": 0.024,
+   "upgrade": 0.001,
+   "undecided": 0.975,
+   "mean_estimate": 3.9970736112846543,
+   "interval_contains_truth": 0.383,
+   "wrongly_claims_any_effect": null,
+   "median_days": 14.0
+  },
+  {
+   "settings": {
+    "effect": 4.0,
+    "veh_day": 200
+   },
+   "trials": 1000,
+   "keep": 0.991,
+   "upgrade": 0.0,
+   "undecided": 0.009,
+   "mean_estimate": 4.215915570973066,
+   "interval_contains_truth": 0.973,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 4.0,
+    "veh_day": 400
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 4.012733886995464,
+   "interval_contains_truth": 0.979,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 4.0,
+    "veh_day": 800
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 3.9979767519831175,
+   "interval_contains_truth": 0.979,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  }
+ ],
+ "halo": [
+  {
+   "settings": {
+    "effect": 4.0,
+    "halo": 0.25
+   },
+   "trials": 1000,
+   "keep": 1.0,
+   "upgrade": 0.0,
+   "undecided": 0.0,
+   "mean_estimate": 2.9798186282258983,
+   "interval_contains_truth": 0.126,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  },
+  {
+   "settings": {
+    "effect": 4.0,
+    "halo": 0.5
+   },
+   "trials": 1000,
+   "keep": 0.592,
+   "upgrade": 0.033,
+   "undecided": 0.375,
+   "mean_estimate": 2.0349787854985073,
+   "interval_contains_truth": 0.0,
+   "wrongly_claims_any_effect": null,
+   "median_days": 14.0
+  },
+  {
+   "settings": {
+    "effect": 4.0,
+    "halo": 0.75
+   },
+   "trials": 1000,
+   "keep": 0.001,
+   "upgrade": 0.994,
+   "undecided": 0.005,
+   "mean_estimate": 0.9482343793243566,
+   "interval_contains_truth": 0.0,
+   "wrongly_claims_any_effect": null,
+   "median_days": 7.0
+  }
+ ],
+ "radar": [
+  {
+   "mean_gap_s": 30,
+   "vehicles": 1500,
+   "matched": 0.9946666666666667,
+   "unmatched_events": 3,
+   "mean_abs_error": 0.5241146298216829,
+   "bias": -0.4623187255134672,
+   "within_3_kmh": 0.9973190348525469
+  },
+  {
+   "mean_gap_s": 8,
+   "vehicles": 1500,
+   "matched": 0.9846666666666667,
+   "unmatched_events": 13,
+   "mean_abs_error": 0.609782669274447,
+   "bias": -0.49446217687164407,
+   "within_3_kmh": 0.99322951929587
+  },
+  {
+   "mean_gap_s": 3,
+   "vehicles": 1500,
+   "matched": 0.96,
+   "unmatched_events": 41,
+   "mean_abs_error": 0.7492890925593506,
+   "bias": -0.4957024069353,
+   "within_3_kmh": 0.9854166666666667
+  }
+ ]
+}
