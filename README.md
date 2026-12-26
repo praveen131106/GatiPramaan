@@ -94,17 +94,15 @@ All traffic in `sample_data/` is synthetic and labelled SIMULATED. Assumptions a
 ## Demo and deck
 
 - Live demo (simulated traffic): https://praveen131106.github.io/GatiPramaan/web/
-- Demo video: [PASTE GOOGLE DRIVE LINK]
-- Pitch deck: [PASTE GOOGLE DRIVE LINK]
+- Demo video: `submission/GatiPramaan_demo_video.mp4` (1 min 57 s)
+- Pitch deck: `submission/GatiPramaan_pitch_deck.pptx`
 
-## Team
+## Team GatiPramaan
 
 | Name | Role |
 |---|---|
-| Praveen Kumar Nayak | Team lead, firmware and radar |
-| [MEMBER 2] | Analysis and testing |
-| [MEMBER 3] | Hardware and field study |
-| [MEMBER 4] | Demo, video and pitch |
+| Praveen Kumar Nayak | Team lead, firmware, radar and hardware |
+| ArunKumar Perisetti | Analysis, testing, demo and pitch |
 
 ## Credits
 
