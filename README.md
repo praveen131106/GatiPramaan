@@ -108,4 +108,4 @@ All traffic in `sample_data/` is synthetic and labelled SIMULATED. Assumptions a
 
 ## Credits
 
-NumPy, SciPy, OpenCV, Matplotlib, pytest, Playwright, FFmpeg, RTClib, MD_Parola and MD_MAX72XX, under their own licences. Radar frame format: Hi-Link HLK-LD2451 protocol document. Speed and fatality model: Elvik et al. (2019). AI tools helped with drafting, code and testing; the team reviewed and is responsible for the work. Sources are listed in `docs/PROBLEM_STATEMENT.md`.
+NumPy, SciPy, OpenCV, Matplotlib, pytest, Playwright, FFmpeg, RTClib, MD_Parola, MD_MAX72XX and Kokoro (kokoro-onnx), under their own licences. Radar frame format: Hi-Link HLK-LD2451 protocol document. Speed and fatality model: Elvik et al. (2019). The demo video uses a computer-generated voice. AI tools helped with drafting, code and testing; the team reviewed and is responsible for the work. Sources are listed in `docs/PROBLEM_STATEMENT.md`.
